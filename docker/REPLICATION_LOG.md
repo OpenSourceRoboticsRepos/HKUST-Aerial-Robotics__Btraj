@@ -93,7 +93,8 @@ Comparison with the paper:
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/ICRA/2018/repos/HKUST-Aerial-Robotics__Btraj
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/HKUST-Aerial-Robotics__Btraj.git
+cd HKUST-Aerial-Robotics__Btraj
 docker build --progress=plain -t osrr/hkust-aerial-robotics__btraj:demo .
 docker run --rm --name osrr_btraj --network none -e ROS_MASTER_PORT=11460 [-v /tmp/out:/out] osrr/hkust-aerial-robotics__btraj:demo
 ```
